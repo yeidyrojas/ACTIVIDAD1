@@ -1,0 +1,40 @@
+body{
+    font-family: Arial, sans-serif;
+    margin: 0;
+}
+
+header{
+    background-color: navy;
+    color: rgb(145, 161, 56);
+    text-align: center;
+    padding: 20px;
+}
+
+.perfil{
+    display: flex;
+    gap: 20px;
+    padding: 20px;
+    align-items: center;
+}
+
+.perfil img{
+    width: 250px;
+    height: 330px;
+    border: 3px solid navy;
+    border-radius: 15px;
+    object-fit: cover;
+}
+
+footer{
+    background: rgba(212, 14, 14, 0.592);
+    color: rgb(0, 0, 0);
+    text-align: center;
+    padding: 15px;
+}
+
+@media(max-width:708px){
+    .perfil{
+        flex-direction: column;
+        text-align: center;
+    }
+}
